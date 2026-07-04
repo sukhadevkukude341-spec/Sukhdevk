@@ -1,0 +1,6 @@
+{
+  "name": "आमडी आमचे गाव",
+  "description": "ग्रामपंचायत आणि गाव संवाद ॲप - Amdi Amche Gaon (Village Administration & Community App)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
